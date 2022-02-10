@@ -1,6 +1,3 @@
-# Configure Access Token Lifetime for ARM
-
-
 There are two parties involved in an access token request: the client, who requests the token, and the resource (the API) that accepts the token when the API is called, referring to https://docs.microsoft.com/en-us/azure/active-directory/develop/access-tokens#what-app-is-a-token-for.
 
 Create token lifetime policy and assign it to the resource app/sp, referring to https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-configurable-token-lifetimes#configurable-token-lifetime-properties.
