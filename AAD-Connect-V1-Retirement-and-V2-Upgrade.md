@@ -1,14 +1,12 @@
-# AAD Connect V1 Retirement and V2 Upgrade
-
-On August 31, 2022, all 1.x versions of Azure AD Connect will be retired because they include SQL Server 2012 components that will no longer be supported. Our customers need upgrade to the most recent version of Azure AD Connect (2.x version) by that date.
+On **August 31, 2022**, all 1.x versions of Azure AD Connect will be retired because they include SQL Server 2012 components that will no longer be supported. Our customers need upgrade to the most recent version of Azure AD Connect (2.x version) by that date.
 
 You can upgrade your Azure AD Connect server from all supported versions with the latest versions:
 
-`Reference link` 
+`Reference link:` 
 
-https://docs.microsoft.com/en-us/azure/active-directory/hybrid/whatis-azure-ad-connect-v2
+> https://docs.microsoft.com/en-us/azure/active-directory/hybrid/whatis-azure-ad-connect-v2
 
-https://docs.microsoft.com/en-us/azure/active-directory/hybrid/reference-connect-version-history#20280
+> https://docs.microsoft.com/en-us/azure/active-directory/hybrid/reference-connect-version-history#20280
 
 Please also be noted that AAD Connect v2 are *NOT* supported to install on Windows server 2008r2/2012/2012r2. This means you must upgrade Windows server before upgrading AAD Connect in place or build new Windows server directly.
  
